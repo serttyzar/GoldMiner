@@ -1,0 +1,5 @@
+gymnasium>=0.29
+numpy>=1.24
+pygame>=2.5
+imageio>=2.34
+imageio-ffmpeg>=0.4
